@@ -1,0 +1,45 @@
+{
+  "name": "x-leetcode-champion",
+  "version": "0.1.0",
+  "description": "Codex skill, prompts, and tools for Xiaomi OJ LeetCode-derived runtime competition workflows.",
+  "author": {
+    "name": "mgh",
+    "email": "mgh@example.com",
+    "url": "https://coder.xiaomi.com/oj/#/contests/2"
+  },
+  "homepage": "https://coder.xiaomi.com/oj/#/contests/2",
+  "repository": "https://example.invalid/x-leetcode",
+  "license": "UNLICENSED",
+  "keywords": [
+    "leetcode",
+    "xiaomi-oj",
+    "competitive-programming",
+    "benchmark",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "X LeetCode Champion",
+    "shortDescription": "Win runtime-first Xiaomi OJ contests with guarded submits.",
+    "longDescription": "A portable Codex configuration for Xiaomi AI Programming Contest workflows: problem intake, algorithm research, high-performance stdin/stdout implementations, local fuzzing and benchmarking, LeetCode validation, and scarce-submission gates.",
+    "developerName": "mgh",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Code",
+      "Browser",
+      "MCP"
+    ],
+    "websiteURL": "https://coder.xiaomi.com/oj/#/contests/2",
+    "privacyPolicyURL": "https://example.invalid/privacy",
+    "termsOfServiceURL": "https://example.invalid/terms",
+    "defaultPrompt": [
+      "Use $x-leetcode-champion for Xiaomi OJ problem A; do not submit until gated.",
+      "Use $x-leetcode-champion to benchmark C++ and C for this LeetCode-derived problem.",
+      "Use $x-leetcode-champion to verify samples, fuzz tests, and LeetCode evidence."
+    ],
+    "brandColor": "#16A34A"
+  }
+}
+

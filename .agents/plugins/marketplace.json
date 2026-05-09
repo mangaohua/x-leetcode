@@ -1,0 +1,21 @@
+{
+  "name": "x-leetcode-local",
+  "interface": {
+    "displayName": "x-leetcode Local"
+  },
+  "plugins": [
+    {
+      "name": "x-leetcode-champion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/x-leetcode-champion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
+

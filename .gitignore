@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.class
+.xlc_build/
+.xlc_tmp/
+problems/**/tests/fuzz-fail-*.in

@@ -1,0 +1,16 @@
+interface:
+  display_name: "X LeetCode Champion"
+  short_description: "Runtime-first Xiaomi OJ contest workflow"
+  brand_color: "#16A34A"
+  default_prompt: "Use $x-leetcode-champion to solve one Xiaomi OJ problem with verification before submit."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "x-leetcode-tools"
+      description: "Local run, benchmark, fuzz, gate, and submission-log helpers"
+      transport: "stdio"
+
+policy:
+  allow_implicit_invocation: true
+
